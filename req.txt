@@ -1,0 +1,8 @@
+flask
+flask-cors
+mcp
+google-genai
+python-dotenv
+python-docx
+openpyxl
+boto3
